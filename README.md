@@ -15,7 +15,7 @@ Bachelor thesis, written with two fellow students. We compared machine learning 
 Personal project, built with Claude Code. It collects my Garmin training data and turns it into daily training suggestions, with a local dashboard and a small phone app.
 
 **[downranking-forever](https://github.com/jonatan-dam/downranking-forever)**  
-Personal project, built with Claude Code. An addon for World of Warcraft: Forever that shows which spell rank gives the most healing or damage for the mana.
+Personal project, built with Claude Code. An addon for World of Warcraft: Forever that shows which spell rank gives the most healing or damage for the mana. Available on [CurseForge](https://www.curseforge.com/wow/addons/downrank-forever).
 
 **[spring-library-rest-api](https://github.com/jonatan-dam/spring-library-rest-api)**  
 Course project (DAT152). A REST API for a library, secured with JWT and OAuth2 through Keycloak. Java and Spring Boot.
