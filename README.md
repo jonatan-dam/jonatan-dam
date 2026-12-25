@@ -18,10 +18,10 @@ Written with two fellow students. We compared machine-learning models for recogn
 Collects my Garmin training data and turns it into daily training suggestions, with a local dashboard and a small phone app. Python, Streamlit, Cloudflare Workers.
 
 **[downranking-forever](https://github.com/jonatan-dam/downranking-forever)**  
-An addon for World of Warcraft: Forever that shows which spell rank gives the most healing or damage for the mana. Available on [CurseForge](https://www.curseforge.com/wow/addons/downrank-forever). Lua.
+An addon for World of Warcraft: Forever that shows which spell rank is best for your mana and which is best per second, and lights up the right heal rank on your action bars as people take damage. Available on [CurseForge](https://www.curseforge.com/wow/addons/downrank-forever). Lua.
 
 **[forever-field-journal](https://github.com/jonatan-dam/forever-field-journal)**  
-A World of Warcraft: Forever addon: a field journal of the game's beasts and creatures, 903 pages in 44 zone chapters. A page starts as a silhouette and fills in with the creature's 3D model when you find it in the world. Lua.
+A World of Warcraft: Forever addon: a field journal of the game's beasts and creatures, with 1440 pages in 75 chapters covering zones, dungeons and raids. Most pages start as a silhouette and fill in with the creature's 3D model when you find it, or when you beat it if it's a dungeon or raid boss. Available on [CurseForge](https://www.curseforge.com/wow/addons/field-journal-forever). Lua.
 
 ## Course projects (HVL)
 
